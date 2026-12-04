@@ -205,3 +205,17 @@ def test_independent_stores_do_not_share_state():
     first.place("O1", "A", 1, 100)
     assert second.stock["A"] == 2
     assert second.orders == {}
+
+
+# ---- added after mutation round 1 (mutant M24 survived) ---------------------------
+@pytest.mark.req("A1")
+def test_store_keeps_its_own_copy_of_the_initial_stock():
+    # Assumption A1 (not stated in the brief): the constructor takes a snapshot,
+    # so orders never modify the dictionary the caller passed in, and later
+    # edits to that dictionary do not leak into the store.
+    initial = {"A": 5}
+    shop = Bookstore(initial)
+    shop.place("O1", "A", 2, 100)
+    assert initial == {"A": 5}
+    initial["A"] = 99
+    assert shop.stock["A"] == 3

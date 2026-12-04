@@ -35,6 +35,8 @@ REQUIREMENTS = collections.OrderedDict([
     ("R20", "SHIPPED and CANCELLED are terminal; invalid transitions raise ValueError "
             "and change nothing."),
     ("R21", "Shipping or cancelling an unknown order ID raises KeyError."),
+    ("A1", "Design assumption (not in the brief): the store copies the initial "
+           "stock dictionary instead of aliasing it."),
 ])
 
 
