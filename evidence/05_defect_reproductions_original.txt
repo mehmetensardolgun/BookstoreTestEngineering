@@ -1,0 +1,4 @@
+D1: discount_rate(10000, True, False) -> 10 (expected 15)
+D1: order_total(10000, True, False, False) -> 9500 (expected 9000)
+D2: place('O1','A',5,100) with stock 5 -> ValueError: insufficient stock (expected: accepted)
+D3: cancel of SHIPPED order accepted; status = CANCELLED stock = 5 (expected: ValueError, stock 3)

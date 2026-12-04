@@ -1,0 +1,8 @@
+== fe9a52b Add test suite derived from partitions, decision tables and state table
+5 failed, 133 passed in 0.17s
+== b4d68b1 Fix D1: premium 15% discount applies from a subtotal of 10,000 (was abov
+3 failed, 135 passed in 0.10s
+== 7a1b0f5 Fix D2: allow ordering exactly the available stock
+1 failed, 137 passed in 0.09s
+== fc05527 Fix D3: only PLACED orders can be cancelled
+138 passed in 0.09s

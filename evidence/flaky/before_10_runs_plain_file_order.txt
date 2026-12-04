@@ -1,0 +1,15 @@
+target: flaky_demo/before
+run | seed       | result | summary line
+----+------------+--------+-----------------------------
+  1 |      plain | PASS   | 3 passed in 0.01s  
+  2 |      plain | FAIL   | 1 failed, 2 passed in 0.01s  test_random_quantity_can_be_ordered
+  3 |      plain | FAIL   | 1 failed, 2 passed in 0.01s  test_random_quantity_can_be_ordered
+  4 |      plain | PASS   | 3 passed in 0.01s  
+  5 |      plain | FAIL   | 1 failed, 2 passed in 0.01s  test_random_quantity_can_be_ordered
+  6 |      plain | FAIL   | 1 failed, 2 passed in 0.01s  test_random_quantity_can_be_ordered
+  7 |      plain | PASS   | 3 passed in 0.01s  
+  8 |      plain | PASS   | 3 passed in 0.01s  
+  9 |      plain | PASS   | 3 passed in 0.01s  
+ 10 |      plain | PASS   | 3 passed in 0.01s  
+
+6 of 10 runs passed, 4 failed

@@ -1,0 +1,15 @@
+target: flaky_demo/before
+run | seed       | result | summary line
+----+------------+--------+-----------------------------
+  1 |     508840 | FAIL   | 2 failed, 1 passed in 0.01s  test_random_quantity_can_be_ordered, test_stock_is_full_at_start
+  2 |     612048 | FAIL   | 2 failed, 1 passed in 0.02s  test_random_quantity_can_be_ordered, test_stock_is_full_at_start
+  3 |     938433 | FAIL   | 2 failed, 1 passed in 0.01s  test_random_quantity_can_be_ordered, test_stock_is_full_at_start
+  4 |     454252 | FAIL   | 1 failed, 2 passed in 0.01s  test_random_quantity_can_be_ordered
+  5 |     558410 | FAIL   | 2 failed, 1 passed in 0.01s  test_random_quantity_can_be_ordered, test_stock_is_full_at_start
+  6 |     990872 | FAIL   | 1 failed, 2 passed in 0.01s  test_random_quantity_can_be_ordered
+  7 |     231529 | FAIL   | 2 failed, 1 passed in 0.01s  test_random_quantity_can_be_ordered, test_stock_is_full_at_start
+  8 |     887128 | FAIL   | 1 failed, 2 passed in 0.01s  test_random_quantity_can_be_ordered
+  9 |     327196 | FAIL   | 1 failed, 2 passed in 0.01s  test_stock_is_full_at_start
+ 10 |     639149 | PASS   | 3 passed in 0.01s  
+
+1 of 10 runs passed, 9 failed

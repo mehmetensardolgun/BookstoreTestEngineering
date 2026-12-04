@@ -1,0 +1,2 @@
+corrected code: caller dict after order = {'A': 5} (unchanged)
+mutant M24:     caller dict after order = {'A': 3} (modified -> observable difference, not equivalent)

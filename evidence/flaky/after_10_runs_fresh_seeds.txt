@@ -1,0 +1,15 @@
+target: flaky_demo/after
+run | seed       | result | summary line
+----+------------+--------+-----------------------------
+  1 |     890033 | PASS   | 8 passed in 0.01s  
+  2 |     388834 | PASS   | 8 passed in 0.01s  
+  3 |     110518 | PASS   | 8 passed in 0.02s  
+  4 |     977492 | PASS   | 8 passed in 0.01s  
+  5 |     602460 | PASS   | 8 passed in 0.01s  
+  6 |     988516 | PASS   | 8 passed in 0.02s  
+  7 |     516909 | PASS   | 8 passed in 0.02s  
+  8 |     197644 | PASS   | 8 passed in 0.02s  
+  9 |     313095 | PASS   | 8 passed in 0.01s  
+ 10 |     447960 | PASS   | 8 passed in 0.01s  
+
+10 of 10 runs passed, 0 failed
